@@ -52,6 +52,7 @@ visual editor lives in its own repository.
 packages/
   core/         # @wiremark/core -- parser, layout engine, hand-drawn SVG renderer (pure JS, no host deps)
   cli/          # @wiremark/cli  -- thin command-line renderer (npx @wiremark/cli in.wiremark -o out.svg)
+  adapter-github/ # Chrome extension + userscript that renders wiremark fences on github.com (not on npm)
   adapter-*/    # thin per-host adapters (Obsidian, markdown-it, remark, ...) -- added as built
 docs/           # portable Markdown language docs (guides + generated reference)
 site/           # Docusaurus app that serves docs/ at https://docs.wiremark.dev/
