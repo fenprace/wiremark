@@ -18,6 +18,10 @@ This is an npm-workspaces monorepo:
 - **`packages/cli`** — the `@wiremark/cli` npm package: a thin command-line renderer
   (`npx @wiremark/cli in.wiremark -o out.svg`). Its bin just calls `@wiremark/core`'s
   `run()` (the `@wiremark/core/cli` export) — no logic of its own.
+- **`packages/adapter-github`** — private (not on npm): a content script that renders
+  ` ```wireframe `/` ```wiremark ` fences on github.com, built by esbuild into both a
+  Chrome MV3 extension and a userscript (`dist/`). Shows the SVG as a `blob:` `<img>`
+  because GitHub's CSP blocks the embedded `data:` font in inline SVG.
 - **`docs/`** + **`site/`** — portable Markdown language docs (`docs/`) served by a
   Docusaurus site (`site/`, `path: '../docs'`). The visual editor and the marketing
   site are separate repos.
@@ -34,6 +38,7 @@ npm run render --workspace @wiremark/cli -- <inputs...> [-o out.svg | -d out-dir
 node packages/cli/bin/wiremark.js <in.wiremark> -o out.svg           # same, directly
 
 npm run build:browser --workspace @wiremark/core    # browser IIFE bundle -> packages/core/dist/wiremark.browser.js
+npm run build --workspace @wiremark/adapter-github  # GitHub extension + userscript -> packages/adapter-github/dist/
 
 npm run docs:reference              # regenerate docs/reference/components.md + the component list in site/static/wiremark-llm.md from meta/element-specs.json
 npm run icons:builtin               # regenerate the built-in icon module + docs/reference/icons.md from meta/builtin-icons.json

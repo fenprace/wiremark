@@ -1,0 +1,30 @@
+{
+  "name": "@wiremark/adapter-github",
+  "version": "0.2.0",
+  "private": true,
+  "displayName": "wiremark for GitHub",
+  "description": "Render ```wireframe and ```wiremark blocks as wiremark previews on GitHub",
+  "homepage": "https://wiremark.dev",
+  "bugs": "https://github.com/Blackburn-Labs/wiremark/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Blackburn-Labs/wiremark.git",
+    "directory": "packages/adapter-github"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs",
+    "package": "npm test && npm run build && cd dist/extension && zip -qr ../wiremark-github.zip ."
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@wiremark/core": "0.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
