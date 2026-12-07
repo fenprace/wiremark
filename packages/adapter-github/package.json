@@ -2,8 +2,8 @@
   "name": "@wiremark/adapter-github",
   "version": "0.1.0",
   "private": true,
-  "displayName": "wiremark for GitHub",
-  "description": "Preview wiremark on GitHub",
+  "displayName": "Wiremark Preview Support for GitHub",
+  "description": "Preview wiremark in markdown on GitHub",
   "homepage": "https://wiremark.dev",
   "bugs": "https://github.com/Blackburn-Labs/wiremark/issues",
   "repository": {
