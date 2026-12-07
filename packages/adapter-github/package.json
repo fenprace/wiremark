@@ -1,9 +1,9 @@
 {
   "name": "@wiremark/adapter-github",
-  "version": "0.2.0",
+  "version": "0.1.0",
   "private": true,
   "displayName": "wiremark for GitHub",
-  "description": "Render ```wireframe and ```wiremark blocks as wiremark previews on GitHub",
+  "description": "Preview wiremark on GitHub",
   "homepage": "https://wiremark.dev",
   "bugs": "https://github.com/Blackburn-Labs/wiremark/issues",
   "repository": {
@@ -22,7 +22,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@wiremark/core": "0.2.0"
+    "@wiremark/core": "*"
   },
   "devDependencies": {
     "esbuild": "^0.28.0"
